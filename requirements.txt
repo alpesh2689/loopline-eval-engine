@@ -1,0 +1,7 @@
+requests
+python-dotenv
+pyyaml
+pydantic
+jinja2
+pdfkit
+openai
